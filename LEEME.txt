@@ -1,0 +1,15 @@
+VelozLab Studio - Android y Linux
+
+1. Sube estos archivos a un hosting con HTTPS. Ejemplo con GitHub Pages:
+   - Crea un repositorio y sube index.html, sw.js, manifest.webmanifest y los dos iconos.
+   - En Settings > Pages elige la rama main y guarda.
+2. Android: abre la direccion en Chrome > menu (tres puntos) > Instalar app
+   (o Agregar a pantalla principal).
+3. Linux: abre la direccion en Chrome o Chromium > icono Instalar en la barra.
+
+Probar en Linux sin subir nada: en esta carpeta ejecuta
+   python3 -m http.server 8000 --bind 127.0.0.1
+y abre http://localhost:8000
+
+Tus proyectos se guardan en cada dispositivo. Usa "Guardar copia" para
+respaldarlos o pasarlos de uno a otro.
